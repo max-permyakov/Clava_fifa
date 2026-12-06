@@ -41,6 +41,7 @@
       </a>
       <nav class="site-nav" aria-label="Основное меню">
         <a href="#menu">Меню</a>
+        <a href="#food">Фото еды</a>
         <a href="#gallery">Атмосфера</a>
         <a href="#visit">Контакты</a>
       </nav>
@@ -113,6 +114,38 @@
       </div>
     </section>
 
+    <section class="food-gallery shell section-space" id="food" aria-labelledby="food-title">
+      <div class="section-heading">
+        <div>
+          <p class="kicker"><span aria-hidden="true"></span> Фотогалерея</p>
+          <h2 id="food-title">Еда <em>крупным планом</em></h2>
+        </div>
+      </div>
+      <div class="food-grid" data-gallery>
+        <a class="gallery-item food-main" href="./assets/food-fruit-waffle.webp" data-photo>
+          <img src="./assets/food-fruit-waffle.webp" alt="Десертная вафля со сливками и мармеладом" width="733" height="1100" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="./assets/food-tomato-waffle.webp" data-photo>
+          <img src="./assets/food-tomato-waffle.webp" alt="Сытная вафля с томатами и зеленью" width="637" height="850" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="./assets/food-chocolate-waffle.webp" data-photo>
+          <img src="./assets/food-chocolate-waffle.webp" alt="Вафля с шоколадным топпингом" width="637" height="850" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="./assets/food-raspberry-drink.webp" data-photo>
+          <img src="./assets/food-raspberry-drink.webp" alt="Розовый напиток в стеклянном стакане" width="637" height="850" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="./assets/food-waffle-cream.webp" data-photo>
+          <img src="./assets/food-waffle-cream.webp" alt="Вафля с кремом и карамельным топпингом" width="643" height="850" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="./assets/food-waffle-coffee.webp" data-photo>
+          <img src="./assets/food-waffle-coffee.webp" alt="Ягодная вафля и холодный кофе на деревянном столике" width="637" height="850" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="./assets/food-ham-waffle.webp" data-photo>
+          <img src="./assets/food-ham-waffle.webp" alt="Вафля с ветчиной, томатами и салатом" width="637" height="850" loading="lazy" decoding="async">
+        </a>
+      </div>
+    </section>
+
     <section class="atmosphere shell section-space" id="gallery" aria-labelledby="gallery-title">
       <div class="section-heading gallery-heading">
         <div>
@@ -121,7 +154,7 @@
         </div>
         <p>Устройтесь у окна с чашкой кофе, зайдите на завтрак с друзьями или возьмите вафлю с собой.</p>
       </div>
-      <div class="gallery-grid">
+      <div class="gallery-grid" data-gallery>
         <a class="gallery-item gallery-main" href="./assets/window.webp" data-photo aria-label="Увеличить фото зала">
           <img src="./assets/window.webp" alt="Солнечный зал кофейни со столиками у большого окна" width="885" height="1180" loading="lazy" decoding="async">
           <span class="photo-label">Зал кофейни</span>

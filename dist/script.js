@@ -1,13 +1,13 @@
 const dialog = document.querySelector(".media-dialog");
 
 if (typeof dialog.showModal === "function") {
-  const photoLinks = [...document.querySelectorAll("[data-photo]")];
   const videoLink = document.querySelector("[data-video]");
   const photoPanel = dialog.querySelector(".dialog-photo");
   const videoPanel = dialog.querySelector(".dialog-video");
   const photo = photoPanel.querySelector("img");
   const caption = photoPanel.querySelector(".dialog-caption");
   const player = videoPanel.querySelector("iframe");
+  let photoLinks = [];
   let photoIndex = 0;
   let opener;
 
@@ -29,11 +29,12 @@ if (typeof dialog.showModal === "function") {
     });
   }
 
-  photoLinks.forEach((link, index) => {
+  document.querySelectorAll("[data-photo]").forEach((link) => {
     openMedia(link, () => {
+      photoLinks = [...link.closest("[data-gallery]").querySelectorAll("[data-photo]")];
       photoPanel.hidden = false;
       videoPanel.hidden = true;
-      showPhoto(index);
+      showPhoto(photoLinks.indexOf(link));
     });
   });
 

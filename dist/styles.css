@@ -273,6 +273,16 @@ h2 { margin-top: .5rem; font-size: clamp(2.65rem, 5.65vw, 5.45rem); line-height:
 .price { flex-shrink: 0; color: var(--rust-deep); font-weight: 800; font-size: .88rem; }
 .menu-card p { color: var(--muted); line-height: 1.55; }
 
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: clamp(.55rem, 1.25vw, 1rem);
+  height: clamp(19rem, 37vw, 34rem);
+}
+.food-main { grid-area: span 2 / span 2; }
+.food-main img { object-position: center 58%; }
+.atmosphere { border-top: 1px solid var(--line); }
 .gallery-heading > p { max-width: 21rem; padding-bottom: .25rem; color: var(--muted); }
 .gallery-grid {
   display: grid;
@@ -292,6 +302,7 @@ h2 { margin-top: .5rem; font-size: clamp(2.65rem, 5.65vw, 5.45rem); line-height:
 }
 .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
 .gallery-item:hover img { transform: scale(1.03); }
+.gallery-item[data-photo] { cursor: zoom-in; }
 .gallery-main { grid-row: span 2; }
 .gallery-main img { object-position: 50% 59%; }
 .photo-label, .video-label {
@@ -425,6 +436,9 @@ h2 { margin-top: .5rem; font-size: clamp(2.65rem, 5.65vw, 5.45rem); line-height:
   .menu-grid { grid-template-columns: 1fr; }
   .menu-card img { aspect-ratio: 1.45; }
   .menu-card h3 { font-size: 1.55rem; }
+  .food-grid { height: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
+  .food-main { grid-column: 1 / -1; grid-row: auto; }
+  .food-grid .food-main { aspect-ratio: 1.4; }
   .gallery-grid { height: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
   .gallery-item { aspect-ratio: 1.16; }
   .gallery-main, .video-card { aspect-ratio: 1.5; grid-column: 1 / -1; grid-row: auto; }
